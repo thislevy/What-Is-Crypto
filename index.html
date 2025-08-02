@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What Is Crypto? A Simple Guide for Everyone</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0 1rem;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+      background-color: #ffffff;
+      color: #000000;
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    header {
+      padding-top: 2rem;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      text-align: justify;
+    }
+
+    p.intro {
+      font-style: italic;
+      color: #555;
+      margin-bottom: 2rem;
+      text-align: justify;
+    }
+
+    section {
+      margin-bottom: 2rem;
+    }
+
+    .toggle-container {
+      text-align: right;
+      margin-top: 1rem;
+    }
+
+    .dark-mode {
+      background-color: #121212;
+      color: #e0e0e0;
+    }
+
+    .dark-mode .intro {
+      color: #bbbbbb;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        font-size: 1rem;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+      }
+
+      h2 {
+        font-size: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toggle-container">
+    <label>
+      🌙 Dark Mode
+      <input type="checkbox" id="darkToggle" />
+    </label>
+  </div>
+
+  <header>
+    <h1>What Is Crypto? A Simple Guide for Everyone</h1>
+    <p class="intro">
+      Cryptocurrency is changing how we think about money and digital ownership. 
+    </p>
+    <p class="intro">
+      This guide is designed for anyone, anywhere, to understand the basics of crypto and how it works.
+    </p>
+  </header>
+
+  <main>
+    <section>
+      <h2>1. Introduction: What Is Cryptocurrency?</h2>
+      <p>
+        Cryptocurrency, or <em>crypto</em>, is a type of digital money that is secured by cryptography. Unlike traditional currencies like the Dollar, Euro, or Rupiah, crypto is not controlled by governments or central banks. Instead, it runs on a technology called <strong>blockchain</strong> as a decentralized network of computers that records transactions openly and securely. The most well-known cryptocurrency is <strong>Bitcoin</strong>, but there are thousands of others like <strong>Ethereum</strong>, <strong>Solana</strong>, and <strong>Cardano</strong>.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. How Does Crypto Work?</h2>
+      <p>
+        Crypto transactions are recorded on a blockchain as a public digital ledger that cannot be easily changed or tampered with. When you send or receive cryptocurrency, that transaction is grouped with others in a “block,” which is then linked to previous blocks, forming a secure and permanent chain. Some cryptocurrencies use a process called <strong>mining</strong> to validate these transactions, while others use <strong>proof of stake</strong>, a more energy-efficient method that relies on validators who hold a certain amount of crypto.
+      </p>
+    </section>
+
+    <section>
+  <h2>3. Benefits and Risks of Crypto</h2>
+  <p><strong>Benefits:</strong></p>
+  <ul>
+    <li>Fast, borderless transactions</li>
+    <li>No need for banks or middlemen</li>
+    <li>Secure and transparent thanks to blockchain</li>
+  </ul>
+  <p><strong>Risks:</strong></p>
+  <ul>
+    <li>High price volatility</li>
+    <li>Risk of scams if not careful</li>
+    <li>Uncertain legal status in some countries</li>
+  </ul>
+  <p>
+    Crypto can empower people in regions with limited banking access, but it also requires responsible use and awareness.
+  </p>
+</section>
+
+    <section>
+      <h2>4. How to Get Started with Crypto</h2>
+      <p>
+        To start using crypto: <br />
+        1. Choose a trusted crypto exchange (e.g., Coinbase, Binance). <br />
+        2. Create an account and verify your identity. <br />
+        3. Deposit funds using bank transfer or e-wallet. <br />
+        4. Buy your desired cryptocurrency. <br />
+        5. (Optional) Transfer it to a secure wallet that only you control. <br /><br />
+        Learning first is always the smartest way to begin your crypto journey.
+      </p>
+    </section>
+  </main>
+
+  <script>
+    const toggle = document.getElementById("darkToggle");
+    toggle.addEventListener("change", function () {
+      document.body.classList.toggle("dark-mode", this.checked);
+    });
+  </script>
+</body>
+</html>
